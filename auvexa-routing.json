@@ -1,72 +1,92 @@
+
 {
-    "id": "217f9df7-c6b7-4c41-9a6d-01118a67427b",
-    "Name": "Обход русских сайтов",
-    "description": "Пользовательский профиль",
-    "type": "CUSTOM",
-    "GlobalProxy": true,
-    "RemoteDNSType": "DoH",
-    "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
-    "RemoteDNSIP": "",
-    "DomesticDNSType": "DoU",
-    "DomesticDNSDomain": "https://8.8.8.8/dns-query",
-    "DomesticDNSIP": "8.8.8.8",
-    "FakeDNS": false,
-    "remoteDnsAddresses": {
-        "DoH": "https://cloudflare-dns.com/dns-query",
-        "DoT": "1.1.1.1",
-        "DoU": "1.1.1.1",
-        "TCP": "1.1.1.1"
-    },
-    "domesticDnsAddresses": {
-        "DoH": "https://8.8.8.8/dns-query",
-        "DoT": "8.8.8.8",
-        "DoU": "8.8.8.8",
-        "TCP": "8.8.8.8"
-    },
-    "DnsHosts": {
-        "cloudflare-dns.com": "1.1.1.1",
-        "dns.google": "8.8.8.8"
-    },
-    "RemoteDns": "https://cloudflare-dns.com/dns-query",
-    "DomesticDns": "8.8.8.8",
-    "Geoipurl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat",
-    "Geositeurl": "https://raw.githubusercontent.com/UnRKN/ru-blocklist/main/ru-blocklist-domain.dat",
-    "LastUpdated": null,
-    "GeoipHash": null,
-    "GeositeHash": null,
-    "DirectSites": [
-        "geosite:RU",
-        "github.com",
-        "*.github.com"
-    ],
-    "ProxySites": [],
-    "BlockSites": [],
-    "DirectIp": [
-        "10.0.0.0/8",
-        "172.16.0.0/12",
-        "192.168.0.0/16",
-        "169.254.0.0/16",
-        "224.0.0.0/4",
-        "255.255.255.255"
-    ],
-    "ProxyIp": [],
-    "BlockIp": [],
-    "DomainStrategy": "AsIs",
-    "RouteOrder": "block-proxy-direct",
-    "UseChunkFiles": false,
-    "bypassPrivateIPs": true,
-    "bypassLocalDNS": false,
-    "isDefault": false,
-    "isEditable": true,
-    "sortOrder": 100,
-    "createdAt": 1795902907342,
-    "updatedAt": 1795903592842,
-    "sourceURL": null,
-    "updateInterval": 86400,
-    "sourceLastUpdated": null,
-    "geoUpdateIntervalHours": null,
-    "providerGeoUpdateIntervalHours": null,
-    "geoLastChecked": null,
-    "providerSubscriptionId": null,
-    "providerName": null
+  "id": "217f9df7-c6b7-4c41-9a6d-01118a67427b",
+  "Name": "Обход русских сайтов",
+  "description": "Российские сайты напрямую, остальной трафик через VPN",
+  "type": "CUSTOM",
+  "GlobalProxy": true,
+
+  "RemoteDNSType": "DoH",
+  "RemoteDNSDomain": "https://cloudflare-dns.com/dns-query",
+  "RemoteDNSIP": "1.1.1.1",
+
+  "DomesticDNSType": "DoH",
+  "DomesticDNSDomain": "https://dns.google/dns-query",
+  "DomesticDNSIP": "8.8.8.8",
+
+  "FakeDNS": false,
+
+  "remoteDnsAddresses": {
+    "DoH": "https://cloudflare-dns.com/dns-query",
+    "DoT": "1.1.1.1",
+    "DoU": "1.1.1.1",
+    "TCP": "1.1.1.1"
+  },
+
+  "domesticDnsAddresses": {
+    "DoH": "https://dns.google/dns-query",
+    "DoT": "8.8.8.8",
+    "DoU": "8.8.8.8",
+    "TCP": "8.8.8.8"
+  },
+
+  "DnsHosts": {
+    "cloudflare-dns.com": "1.1.1.1",
+    "dns.google": "8.8.8.8"
+  },
+
+  "RemoteDns": "https://cloudflare-dns.com/dns-query",
+  "DomesticDns": "https://dns.google/dns-query",
+
+  "Geoipurl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat",
+  "Geositeurl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat",
+
+  "LastUpdated": null,
+  "GeoipHash": null,
+  "GeositeHash": null,
+
+  "DirectSites": [
+    "geosite:category-ru",
+    "github.com",
+    "*.github.com"
+  ],
+
+  "ProxySites": [],
+  "BlockSites": [],
+
+  "DirectIp": [
+    "geoip:private",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16",
+    "169.254.0.0/16",
+    "224.0.0.0/4",
+    "255.255.255.255"
+  ],
+
+  "ProxyIp": [],
+  "BlockIp": [],
+
+  "DomainStrategy": "AsIs",
+  "RouteOrder": "block-proxy-direct",
+
+  "UseChunkFiles": false,
+  "bypassPrivateIPs": true,
+  "bypassLocalDNS": false,
+
+  "isDefault": false,
+  "isEditable": true,
+  "sortOrder": 100,
+
+  "createdAt": 1795902907342,
+  "updatedAt": 1795903592842,
+
+  "sourceURL": null,
+  "updateInterval": 86400,
+  "sourceLastUpdated": null,
+  "geoUpdateIntervalHours": null,
+  "providerGeoUpdateIntervalHours": null,
+  "geoLastChecked": null,
+  "providerSubscriptionId": null,
+  "providerName": null
 }
